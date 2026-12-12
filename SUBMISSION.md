@@ -18,4 +18,6 @@ Real OpenUI Lang, streamed line by line. @openuidev
 
 https://github.com/arefki/restockboard-openui
 
-Blocker before final: official fine-print rules page was not exposed in fetched page text; verify Indonesia eligibility, age and hardware shipping in live browser before posting/submitting. Public FAQ says free, solo/team, no deployment needed, repo + about-one-minute video + public X/LinkedIn post.
+Rules verified live 13 Dec 2026: online from anywhere, no Indonesia ban, 18+, AI coding tools allowed, old projects welcome. Hardware shipping is not addressed in the rules; if a prize cannot be provided it is replaced with a similar item or gift card of equal retail value. Free, solo/team, no deployment needed, repo + about-one-minute video + public X/LinkedIn post.
+
+Repo pushed and verified live 13 Dec 2026. Still NOT posted and NOT submitted — public X/LinkedIn post and final submission need Eki.
